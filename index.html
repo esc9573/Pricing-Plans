@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        body {
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        
+        header {
+            height: 200px;
+            display: block;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 10px;
+        }
+        
+        .top-p {
+            font-size: 12px;
+            color: black;
+            padding: 10px;
+            margin: 0;
+        }
+        
+        .h1-top {
+            font-size: 50px;
+            color: black;
+            margin: 10px;
+        }
+        
+        .p-cent {
+            font-size: 14px;
+            color: #777;
+            max-width: 600px;
+            margin: 10px auto 40px;
+        }
+        
+        .Cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .card {
+            flex: 1 1 220px;
+            max-width: 240px;
+        }
+        
+        .card-top {
+            padding: 20px;
+            width: 200px;
+            background: blueviolet;
+            height: 130px;
+            border-radius: 30px;
+            z-index: 9;
+            color: white;
+        }
+        
+        .card-top h2 {
+            font-size: 12px;
+            font-weight: 500;
+        }
+        
+        .card-top p {
+            font-size: 30px;
+            letter-spacing: 1px;
+        }
+        
+        .card-top p span {
+            font-size: 12px;
+            letter-spacing: 0px;
+        }
+        
+        .card-bottom {
+            width: 80%;
+            height: 62%;
+            margin: -30px 0 0 28px;
+            border-radius: 15px;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-bottom:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        }
+        
+        .icon-circle {
+            position: absolute;
+            width: 50px;
+            height: 45px;
+            background: #fff;
+            border-radius: 20px;
+            padding: 2px 0 0 0;
+            text-align: center;
+            margin: -31px 0 0 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+            font-size: 22px;
+            color: rgb(115, 16, 244);
+        }
+        
+        .icon-circle i {
+            position: absolute;
+            width: 35px;
+            height: 35px;
+            margin: 10px 0 0 -16px;
+            text-align: center;
+        }
+        
+        .card-bottom p {
+            margin-top: 30px;
+            font-size: 12px;
+            padding: 16px;
+            margin: 0 10px 0 0;
+        }
+        
+        .card-bottom button {
+            background-color: white;
+            border: 1px solid blueviolet;
+            color: blueviolet;
+            padding: 6px;
+            width: 120px;
+            font-weight: 600px;
+            text-align: center;
+            border-radius: 20px;
+            margin: 20px;
+        }
+        
+        .card-bottom button:hover {
+            background-color: blueviolet;
+            color: white;
+        }
+    </style>
+    <title>Simple Page</title>
+</head>
+
+<body>
+    <header>
+        <p class="top-p">WORK PACKAGES</p>
+        <h1 class="h1-top">Pricing Plans</h1>
+        <p class="p-cent">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utrices we vitae volutpat finibus. Sed lectus ligula, cursus quis nunc et tincidunt feugiat velit.
+        </p>
+    </header>
+
+    <main class="Cards">
+
+        <div class="card">
+            <div class="card-top">
+                <h2>Basic Package</h2>
+                <p>$450 <span>/ month</span></p>
+
+            </div>
+            <div class="card-bottom">
+                <div class="icon-circle"><i class="fa-solid fa-bullhorn"></i></div>
+                <p>✔️ Website Design</p>
+                <p>✔️ Graphic Designing</p>
+                <p>✔️ Web Development</p>
+                <p>✔️ Business Consulting</p>
+                <button>Select Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <h2>Professianal Package</h2>
+                <p>$550 <span>/ month</span></p>
+
+            </div>
+            <div class="card-bottom">
+                <div class="icon-circle"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                <p>✔️ Website Design</p>
+                <p>✔️ Graphic Designing</p>
+                <p>✔️ Web Development</p>
+                <p>✔️ Business Consulting</p>
+                <button>Select Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-top">
+                <h2>Startup Package</h2>
+                <p>$650 <span>/ month</span></p>
+
+            </div>
+
+            <div class="card-bottom">
+                <div class="icon-circle"><i class="fa-solid fa-anchor"></i></div>
+
+                <p>✔️ Website Design</p>
+                <p>✔️ Graphic Designing</p>
+                <p>✔️ Web Development</p>
+                <p>✔️ Business Consulting</p>
+                <button>Select Now</button>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <div class="card-top">
+                <h2>Business Package</h2>
+                <p>$750 <span>/ month</span></p>
+
+            </div>
+            <div class="card-bottom">
+                <div class="icon-circle"><i class="fa-solid fa-plane"></i></div>
+                <p>✔️ Website Design</p>
+                <p>✔️ Graphic Designing</p>
+                <p>✔️ Web Development</p>
+                <p>✔️ Business Consulting</p>
+                <button>Select Now</button>
+            </div>
+        </div>
+    </main>
+
+
+</body>
+
+</html>
